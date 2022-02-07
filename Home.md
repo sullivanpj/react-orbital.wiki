@@ -6,4 +6,4 @@ React Orbital is a state management library for [react](https://reactjs.org/) wi
 
 More information on this package is coming soon. 
 
-If you're interested in contributing please reach out to: patrick.joseph.sullivan@protonmail.com.
+If you're interested in contributing to this project, please reach out to: patrick.joseph.sullivan@protonmail.com.
